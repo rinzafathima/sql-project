@@ -1,4 +1,3 @@
-# sql-project
 # boAt Sales Analysis (SQL)
 
 A MySQL project that analyses boAt sales data to study order trends, products, profitability, sales channels, regions and customers.
